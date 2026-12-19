@@ -1,0 +1,1 @@
+{"name":"HumanoidLocomotion.Editor","rootNamespace":"HumanoidLocomotion","references":["HumanoidLocomotion.Runtime"],"includePlatforms":["Editor"]}
