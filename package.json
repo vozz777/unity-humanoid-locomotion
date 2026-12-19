@@ -1,0 +1,15 @@
+{
+  "name": "com.unity-humanoid.locomotion-tools",
+  "displayName": "Humanoid Locomotion Tools",
+  "version": "0.1.0",
+  "unity": "6000.3",
+  "description": "Direction-aware humanoid locomotion and editor-only foot speed sampling.",
+  "samples": [
+    {
+      "displayName": "Neutral animation check",
+      "description": "Procedural neutral rig and animation, with no imported assets.",
+      "path": "Samples~/NeutralCheck"
+    }
+  ],
+  "license": "MIT"
+}
